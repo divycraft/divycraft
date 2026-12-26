@@ -13,8 +13,6 @@
 
 - 📫 How to reach me **divyanshusharma214@gmail.com**
 
-- ⚡ Fun fact **i am in my 3nd year of college**
-
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://twitter.com/na" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/twitter.svg" alt="na" height="30" width="40" /></a>
